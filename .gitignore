@@ -1,0 +1,21 @@
+# application data - NEVER commit payroll data, databases, logs or credentials
+data/
+*.db
+*.db-wal
+*.db-shm
+.secret_key
+FIRST_RUN_CREDENTIALS.txt
+.env
+*.log
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,15 @@
+# Payroll Intelligence & Audit System - runtime dependencies (Python 3.11+)
+# Lower bounds are the minimum supported; requirements-lock.txt holds the exact versions the test-suite passed on.
+streamlit>=1.40
+pandas>=2.2
+numpy>=1.26
+plotly>=5.24
+SQLAlchemy>=2.0
+openpyxl>=3.1
+xlrd>=2.0.1          # legacy .xls files
+scikit-learn>=1.4    # optional anomaly detection (IsolationForest)
+reportlab>=4.0       # PDF reports
+kaleido>=1.0         # charts inside PDFs (needs Google Chrome / Chromium installed; PDFs still build without it)
+
+# Optional: Gemini commentary (also needs the GEMINI_API_KEY environment variable)
+# google-genai>=1.0

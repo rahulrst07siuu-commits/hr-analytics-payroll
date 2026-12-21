@@ -1,0 +1,13 @@
+# Exact versions the full test-suite (92 backend + 32 UI tests) passed on, Python 3.13
+streamlit==1.68.0
+pandas==3.0.5
+numpy==2.5.3
+plotly==7.2.0
+SQLAlchemy==2.1.10
+openpyxl==3.1.5
+xlrd==2.0.2
+scikit-learn==1.9.1
+reportlab==5.0.1
+kaleido==1.5.2
+pypdf==6.17.0
+pytest==9.1.1
